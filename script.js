@@ -13,7 +13,7 @@ function mostrarProdutos(produtos) {
 }
 
 function buscarProdutos() {
-  fetch('https://fakestoreapi.com/products')
+  fetch('https://vitrine-no-ar-zeta.vercel.app/api/produtos')
     .then(function (resposta) {
       return resposta.json();
     })
