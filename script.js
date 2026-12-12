@@ -5,9 +5,9 @@ function mostrarProdutos(produtos) {
   aviso.textContent = '';
   produtos.forEach(function (produto) {
     lista.innerHTML += '<div class="cartao">' +
-      '<img src="' + produto.image + '" alt="">' +
-      '<h3>' + produto.title + '</h3>' +
-      '<p>R$ ' + produto.price + '</p>' +
+      '<img src="' + produtos.image + '" alt="">' +
+      '<h3>' + produtos.title + '</h3>' +
+      '<p>R$ ' + produtos.price + '</p>' +
       '</div>';
   });
 }
