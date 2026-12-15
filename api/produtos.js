@@ -14,5 +14,5 @@ const produtos = [
 ];
 
 export function GET() {
-  return Response.json(produto);
+  return Response.json(produtos);
 }
